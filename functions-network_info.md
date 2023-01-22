@@ -5,7 +5,7 @@ def network_info(ip, suffix):
 ```
 
 
-Links
+### Links
 
 Funktions
 * https://www.w3schools.com/python/python_functions.asp
