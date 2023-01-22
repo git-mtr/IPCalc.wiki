@@ -1,4 +1,5 @@
 
+### Funktion
 Create the function network_info with two arguments ip and suffix 
 ```
 def network_info(ip, suffix):
