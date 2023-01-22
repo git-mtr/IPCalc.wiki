@@ -1,3 +1,4 @@
+### Exception Handling
 
 ```python
     try:
